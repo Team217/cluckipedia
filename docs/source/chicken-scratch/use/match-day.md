@@ -1,6 +1,7 @@
 # Match day checklist
 
-Print this or keep it open on the laptop.
+Print this or keep it open on the laptop. For the why behind each step, see
+the [Data quick guide](data-guide.md).
 
 ## The week before
 
@@ -20,6 +21,9 @@ Print this or keep it open on the laptop.
       it gets the roster, schedule and station.
 - ☐ Check on one tablet: **View Events** shows the event and its matches,
       and the scout list has the right names.
+- ☐ On the laptop, **Sync → Open dashboards** once, so the browser
+      dashboards keep an offline copy. If it says to build them, run
+      `tool\build_dashboard.bat`.
 
 ```{admonition} If the schedule isn't on TBA yet
 :class: tip
@@ -34,7 +38,14 @@ internet.
 - ☐ Each scout: **Bluetooth Sync → Connect & Sync** at the start of the
       day. While connected, new matches sync automatically.
 - ☐ Laptop: connect to the master and tick **Sync automatically**.
-- ☐ Every few matches, look at the **Scouting coverage** dashboard for gaps.
+- ☐ Every few matches, look at the **Scouting Coverage** dashboard for gaps.
+- ☐ When the laptop has internet, **Data → Get Official Results** (it also
+      refreshes every 10 minutes by itself). Check **Scouting Accuracy →
+      Flagged Matches** and talk to the scouts on those matches.
+- ☐ After pit scouting: download the spreadsheet and photos and **Data →
+      Import Pit Scouting…** ([how](data-guide.md)).
+- ☐ Before each of our matches: the drive coach plans it on the **Drive
+      Coach** dashboard's Strategy Board (pick the match with **Qual**).
 - ☐ If a tablet drops off Bluetooth: reconnect it. Nothing is lost; it
       catches up on reconnect.
 - ☐ If Bluetooth won't work at all: scouts show the **Submit** QR code;
@@ -49,6 +60,9 @@ internet.
 ## After the event
 
 - ☐ Final sync to the laptop.
+- ☐ **Get Official Results** one last time; review the **Climb
+      Mismatches** (watch the video, then Scout Was Right / Official Was
+      Right).
 - ☐ On the laptop: **Data → Export CSV…** for the event, and back up
       `scouting.db` (copy it somewhere safe).
 - ☐ Optionally copy the tablets' raw files into the team's `ScoutingData`

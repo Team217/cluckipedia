@@ -15,6 +15,15 @@ statistics, sorting, a grid layout engine and custom charts. Read
 | `dashboard/tile_settings.dart` | A tile's settings dialog |
 | `dashboard/viz.dart` | Chart colours and chart widgets |
 | `pages/dashboard_page.dart` | The screen: toolbar, palette, loading and saving |
+| `analysis/official.dart` | Official results from The Blue Alliance: corrections, foul-awarded climbs, scouting accuracy and flagged matches |
+| `dashboard/dashboard_source.dart` | Where the dashboards get their data: `TabletDashboardSource` (`tablet_source.dart`) on a tablet, `CompanionSource` (`viewer/companion_source.dart`) in the browser |
+| `dashboard/team_profile.dart` | Team Profile tile: photo, logo, pit answers, key stats |
+| `dashboard/compare_tile.dart`, `stat_picker.dart`, `team_picker.dart` | Compare Teams tile and its pickers |
+| `dashboard/auton_viewer.dart` | Auton Paths tile, with replay |
+| `dashboard/accuracy_tile.dart` | Scouting Accuracy tile and its views |
+| `dashboard/strategy_board.dart` | Strategy Board: field, robot tokens and pen; each match's board is kept in the tile's settings |
+| `dashboard/net_image.dart` | `RetryingImage`: a network image that keeps retrying, for photos and logos while the companion restarts |
+| `viewer/viewer_main.dart` | Entry point of the browser build of the dashboards |
 
 ## `metrics.dart`
 

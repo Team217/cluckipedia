@@ -3,7 +3,10 @@
 The companion app runs on a Windows or Linux laptop. It's the long-term home
 of the scouting data and the place to set up rosters, events and tablets.
 
-**Start it** from the `companion` folder:
+**Start it** by double-clicking **`companion\run_companion.bat`**. The first
+time, it sets up its Python environment (needs Python 3.11 or newer); after
+an update it installs any new libraries by itself. Or, from the `companion`
+folder:
 
 ```powershell
 .venv\Scripts\python -m chicken_companion
@@ -63,6 +66,31 @@ Great for learning and testing.
   **Re-read everything from selected tablet** makes the next sync start from
   the beginning.
 
+**Dashboards in a web browser** (at the bottom of the Sync tab): while the
+app is open it serves the dashboards at **http://localhost:8217**.
+**Open dashboards** opens them in your browser.
+
+- They check for new data every 15 seconds, so whatever syncs here shows up
+  without reloading.
+- Once opened on this laptop they also work **offline**, with the last data
+  they saw. In Edge or Chrome, **Install app** (icon in the address bar)
+  gives them their own window and Start-menu icon.
+- Tick **Let other devices on this network open them** to use them on a
+  Surface, phone or second laptop: open one of the addresses shown (like
+  `http://192.168.1.20:8217`) on that device. Windows may ask to let Python
+  through the firewall: allow it on *private* networks.
+- **Just the dashboards, without the companion window:** double-click
+  **`companion\open_dashboards.bat`**. It serves the dashboards from the same
+  database and opens them in your browser. A small window stays open while
+  they run; close it to stop. If the companion is already open, it just opens
+  the browser. Run `open_dashboards.bat --share` to also let other devices on
+  the network open them. (It doesn't sync with tablets or download official
+  results; use the companion app for that.)
+- The dashboards are a web build of the tablet's dashboard code. After
+  cloning the project, or after the dashboard code changes, rebuild it once
+  from the `chicken_scratch` folder with `tool\build_dashboard.bat` (needs
+  Flutter). Until it's built, the page says how.
+
 ## Data
 
 ![Data tab](../images/companion/data_tab.png)
@@ -79,6 +107,20 @@ see each event found, how many records it has and how many are already in
 the database. Records already in the database are kept unless you tick
 **Replace**. Identical copies like `..._453(1).json` are skipped. Details:
 [Scouting data by season](../database/scouting-data.md).
+
+**Import Pit Scouting…** loads the pit scouting Google Form's answers and
+robot photos, so they show on the dashboards' Team Profile. Download the
+event spreadsheet (as .xlsx) and the form's photo folder into the event's
+folder, next to its `Raw_JSON` folder, then pick that folder (or the whole
+year). The steps are in the [Data quick guide](data-guide.md).
+
+**Get Official Results** downloads every played match's official result
+from The Blue Alliance for the event picked above (or the current event),
+plus team logos. While the app is open it also does this for the current
+event every 10 minutes whenever the laptop is online. It uses the key on
+the Admin tab, or the tablet app's built-in key if none is entered. The
+dashboards use the results to correct climbs and to show how accurate the
+scouting is (see [Dashboards](dashboards.md)).
 
 ## Seasons
 

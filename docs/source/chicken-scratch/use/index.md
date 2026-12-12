@@ -3,6 +3,8 @@
 - [Tablet app](tablet-app.md): every screen scouts and the master tablet use.
 - [Dashboards](dashboards.md): the analysis screens for the strategy team.
 - [Companion app](companion-app.md): the laptop program.
+- [Data quick guide](data-guide.md): where the data lives, how to sync it,
+  and how pit scouting, official results and old seasons get pulled in.
 - [Match day checklist](match-day.md): what to do before, during and after an
   event.
 
@@ -28,5 +30,6 @@ flowchart TD
 tablet-app
 dashboards
 companion-app
+data-guide
 match-day
 ```

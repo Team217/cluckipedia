@@ -28,7 +28,7 @@ reference/index
 | Part | What it is | Written in |
 |---|---|---|
 | **Tablet app** | The app scouts use on six Android tablets, plus dashboards for the strategy team | Flutter / Dart |
-| **Companion app** | A desktop program (Windows or Linux) that collects data from the tablets, stores every season's data, and pushes rosters, schedules and settings to the tablets | Python / PyQt6 |
+| **Companion app** | A desktop program (Windows or Linux) that collects data from the tablets, stores every season's data, pushes rosters, schedules and settings to the tablets, and serves the dashboards to web browsers | Python / PyQt6 |
 | **This documentation** | What you're reading. It lives in the `docs/` folder | Markdown |
 
 ## Where to start
@@ -38,6 +38,8 @@ reference/index
   [Your first day](start/first-day.md). No programming experience needed.
 - **Scouting at an event?** [Tablet app](use/tablet-app.md) and the
   [Match day checklist](use/match-day.md).
+- **Moving data around?** The [Data quick guide](use/data-guide.md) shows
+  where everything lives and how to sync, upload and import it.
 - **Working with the data?** [Database](database/index.md) explains every
   table and field, and [Querying the data](database/querying.md) shows how to
   ask questions of it.

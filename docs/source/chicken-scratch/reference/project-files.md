@@ -15,6 +15,7 @@ Every top-level folder and important file. Details for code files are in the
 | `ios/`, `linux/`, `macos/`, `web/`, `windows/` | Created by Flutter for other platforms. Not used; the app targets Android |
 | `tool/lora_stdio_responder.dart` | Runs the tablet's link code on a computer, for the companion's tests |
 | `tool/publish_docs.py` | Copies `docs/` into a Cluckipedia clone for publishing |
+| `tool/build_dashboard.bat`, `tool/finish_dashboard_build.py` | Build the dashboards for the web into `companion/dashboard_web/` |
 | `companion/` | The desktop companion app (Python) |
 | `docs/` | This documentation (Markdown + images) |
 | `pubspec.yaml` | Tablet app name, **version**, packages, assets |
@@ -23,7 +24,7 @@ Every top-level folder and important file. Details for code files are in the
 | `.gitignore` | Files Git ignores (builds, `ScoutingData/`, virtual environments) |
 | `README.md` | Short project front page |
 | `TODO.md` | An old to-do list |
-| `ScoutingData/` | *Not in Git.* The team's archive of raw match files by year; imported by the companion |
+| `ScoutingData/`, `2026_Data-*/` | *Not in Git.* The team's archive of raw match files, spreadsheets and pit photos by year; imported by the companion. Has students' names |
 | `build/` | *Not in Git.* Build output, including the APK |
 
 ## `assets/`
@@ -58,6 +59,10 @@ Every top-level folder and important file. Details for code files are in the
 | `PROTOCOL.md` | Points to [Link protocol](protocol.md), where the spec lives |
 | `protocol_vectors.json` | Exact protocol examples both apps test against |
 | `requirements.txt` | Python packages |
+| `run_companion.bat` | Double-click to start the app |
+| `open_dashboards.bat` | Double-click to serve the browser dashboards and open them, without the window |
+| `setup_env.bat` | Sets up or updates `.venv`; used by both launchers |
+| `dashboard_web/` | *Not in Git.* The browser dashboards, built by `tool/build_dashboard.bat` and served at port 8217 |
 | `README.md` | Short guide (these docs have the full version) |
 | `.venv/` | *Not in Git.* The virtual environment |
 | `pytest.ini` | Test settings |
